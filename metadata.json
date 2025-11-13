@@ -1,0 +1,7 @@
+{
+  "name": "سجين الوحدة",
+  "description": "تطبيق ويب لتأليف الكتب والقصص باستخدام Gemini AI. أدخل فكرتك واحصل على نص إبداعي.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
